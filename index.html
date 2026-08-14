@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ShadowMods - Minecraft Bedrock Mods, Addons & Zip Downloads by ShadowGamerrOP">
+<title>ShadowMods | Minecraft Bedrock Mods & Zip Download</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:'Outfit',sans-serif;background:#06090e;color:#e2e8f0;line-height:1.6;overflow-x:hidden}
+::-webkit-scrollbar{width:8px}::-webkit-scrollbar-track{background:#06090e}
+::-webkit-scrollbar-thumb{background:#1e293b;border-radius:4px}::-webkit-scrollbar-thumb:hover{background:#00e676}
+.top-bar{background:linear-gradient(90deg,#052e16 0%,#022c22 50%,#052e16 100%);border-bottom:1px solid #10b98133;text-align:center;padding:8px 15px;font-size:13px;color:#6ee7b7;font-weight:500}
+.top-bar span{background:#00e676;color:#022c22;padding:2px 8px;border-radius:20px;font-weight:700;font-size:11px;margin-right:6px;text-transform:uppercase}
+header{padding:50px 20px 35px;text-align:center;background:radial-gradient(circle at 50% 0%,#054020 0%,#091710 45%,#06090e 85%);position:relative}
+header::after{content:'';position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:80%;height:1px;background:linear-gradient(90deg,transparent,#00e67666,transparent)}
+.logo{font-size:48px;font-weight:900;letter-spacing:-1px;display:inline-flex;align-items:center;gap:10px}
+.logo-text{background:linear-gradient(135deg,#fff 30%,#00e676 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.subtitle{margin-top:8px;color:#94a3b8;font-size:16px}
+nav{position:sticky;top:0;z-index:100;background:rgba(10,15,23,.85);backdrop-filter:blur(12px);border-bottom:1px solid #1e293b}
+.nav-inner{max-width:1100px;margin:auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center}
+.nav-logo{font-weight:800;font-size:20px;color:#00e676;text-decoration:none}.nav-links{display:flex;gap:20px}
+.nav-links a{color:#cbd5e1;text-decoration:none;font-size:15px;font-weight:500;padding:6px 12px;border-radius:8px}
+.nav-links a:hover{color:#00e676;background:#00e67615}
+.hero{max-width:1100px;margin:30px auto 10px;padding:0 20px;text-align:center}
+.hero h1{font-size:36px;font-weight:800;color:#f8fafc;line-height:1.2}.hero p{color:#94a3b8;margin:10px auto 0;font-size:16px;max-width:650px}
+.hero-buttons{margin-top:24px;display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
+.btn{padding:12px 24px;border-radius:12px;text-decoration:none;font-weight:700;font-size:15px;display:inline-flex;align-items:center;gap:8px;border:none;cursor:pointer}
+.btn-yt{background:#f00;color:#fff;box-shadow:0 4px 15px rgba(255,0,0,.3)}.btn-yt:hover{background:#c00;transform:translateY(-2px)}
+.btn-web{background:#0f172a;color:#00e676;border:1px solid #00e67644}.btn-web:hover{border-color:#00e676;background:#00e67615;transform:translateY(-2px)}
+.controls-area{max-width:1100px;margin:35px auto 10px;padding:0 20px}.search-wrapper{position:relative;max-width:700px;margin:0 auto 20px}
+.search-wrapper input{width:100%;padding:16px 48px;border-radius:14px;outline:none;border:1.5px solid #1e293b;background:#0b111a;color:#fff;font-size:16px;font-family:inherit}
+.search-wrapper input:focus{border-color:#00e676;box-shadow:0 0 20px rgba(0,230,118,.2)}.search-icon{position:absolute;left:16px;top:50%;transform:translateY(-50%);font-size:18px;color:#64748b}
+.clear-search{position:absolute;right:16px;top:50%;transform:translateY(-50%);background:none;border:none;color:#64748b;font-size:18px;cursor:pointer;display:none}
+.categories{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:15px}
+.cat-btn{padding:8px 18px;border-radius:30px;background:#0e1622;border:1px solid #1e293b;color:#94a3b8;font-size:14px;font-weight:600;cursor:pointer;font-family:inherit}
+.cat-btn:hover,.cat-btn.active{background:#00e676;color:#06090e;border-color:#00e676;box-shadow:0 2px 10px rgba(0,230,118,.3)}
+.section-title{text-align:center;margin:35px 0 25px}.section-title h2{font-size:28px;color:#fff}.section-title p{color:#64748b;font-size:14px;margin-top:4px}
+.mods-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;max-width:1100px;margin:0 auto;padding:0 20px}
+.mod-card{background:#0d1520;border:1px solid #1e293b;border-radius:20px;overflow:hidden;transition:.3s;display:flex;flex-direction:column;position:relative}
+.mod-card:hover{transform:translateY(-6px);border-color:#00e676;box-shadow:0 12px 35px rgba(0,230,118,.15)}
+.mod-banner{height:160px;background:linear-gradient(135deg,#092e1a,#0d1e2b);display:flex;justify-content:center;align-items:center;font-size:65px;position:relative}
+.mod-badge{position:absolute;top:12px;right:12px;background:rgba(6,9,14,.85);border:1px solid #00e67688;color:#00e676;padding:4px 10px;border-radius:20px;font-size:12px;font-weight:700}
+.mod-body{padding:22px;display:flex;flex-direction:column;flex-grow:1}.mod-title{font-size:20px;color:#fff;margin-bottom:8px}
+.mod-desc{color:#94a3b8;font-size:14px;line-height:1.5;margin-bottom:16px;flex-grow:1}.mod-meta{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.tag-badge{background:#112219;color:#4ade80;border:1px solid #164e2d;padding:4px 10px;border-radius:6px;font-size:12px}.size-badge{background:#1e293b;color:#cbd5e1;padding:4px 10px;border-radius:6px;font-size:12px}
+.download-btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:14px;background:#00e676;color:#041209;text-decoration:none;border-radius:12px;font-weight:800;font-size:15px;border:none;cursor:pointer}
+.download-btn:hover{background:#10b981;color:#fff;box-shadow:0 4px 15px rgba(16,185,129,.4)}
+.no-results{display:none;text-align:center;padding:50px 20px;color:#64748b}.no-results div{font-size:45px;margin-bottom:10px}
+.yt-box{max-width:800px;margin:60px auto 40px;padding:30px 25px;background:#0b121b;border:1px solid #1e293b;border-radius:24px;text-align:center}
+.yt-avatar{width:80px;height:80px;border-radius:50%;background:linear-gradient(135deg,#f00,#900);margin:0 auto 15px;display:flex;justify-content:center;align-items:center;font-size:36px}
+.yt-title{font-size:24px;color:#fff}.yt-handle{color:#ff4d4d;font-size:15px;font-weight:700}.yt-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:25px 0}
+.stat-card{background:#060a10;border:1px solid #1e293b;padding:15px 10px;border-radius:12px}.stat-num{font-size:22px;font-weight:800;color:#00e676}.stat-lbl{font-size:12px;color:#64748b}
+.guide-box{max-width:800px;margin:40px auto;background:#0b121b;border:1px solid #1e293b;border-radius:20px;padding:25px}.guide-box h3{font-size:20px;color:#00e676;margin-bottom:12px}
+.guide-steps{list-style:none;counter-reset:step-counter}.guide-steps li{counter-increment:step-counter;position:relative;padding-left:35px;margin-bottom:12px;color:#94a3b8;font-size:14px}
+.guide-steps li::before{content:counter(step-counter);position:absolute;left:0;top:2px;width:22px;height:22px;background:#00e67620;border:1px solid #00e676;color:#00e676;border-radius:50%;text-align:center;font-size:12px;font-weight:700;line-height:20px}
+footer{margin-top:80px;padding:40px 20px;text-align:center;background:#04070b;border-top:1px solid #1e293b}footer h3{color:#00e676;font-size:20px}footer p{color:#64748b;font-size:13px;margin-top:6px}.disclaimer{max-width:700px;margin:20px auto 0;font-size:12px;color:#475569}
+.modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,.85);backdrop-filter:blur(8px);display:none;justify-content:center;align-items:center;z-index:1000;padding:20px}
+.modal-card{background:#0d1520;border:1px solid #00e67655;border-radius:24px;max-width:480px;width:100%;padding:30px;text-align:center;position:relative;box-shadow:0 20px 50px rgba(0,0,0,.8);animation:popup .3s ease-out}
+@keyframes popup{from{opacity:0;transform:scale(.9)}to{opacity:1;transform:scale(1)}}.modal-close{position:absolute;top:16px;right:18px;background:none;border:none;color:#64748b;font-size:22px;cursor:pointer}
+.modal-icon{font-size:55px;margin-bottom:10px}.modal-title{font-size:22px;font-weight:800;color:#fff}.modal-file-info{background:#060a10;border:1px solid #1e293b;border-radius:12px;padding:12px;margin:18px 0;font-size:13px;color:#94a3b8;text-align:left}.modal-file-info p{display:flex;justify-content:space-between;margin-bottom:4px}.modal-file-info strong{color:#00e676}
+.dl-options{display:flex;flex-direction:column;gap:10px;margin-top:15px}.btn-dl-zip{background:#00e676;color:#041209;padding:14px;border-radius:12px;text-decoration:none;font-weight:800;border:none;cursor:pointer}.btn-dl-mc{background:#1e293b;color:#cbd5e1;padding:12px;border-radius:12px;text-decoration:none;font-weight:700;border:1px solid #334155;cursor:pointer}
+@media(max-width:600px){.logo{font-size:34px}.hero h1{font-size:26px}.yt-stats{grid-template-columns:1fr}.nav-inner{flex-direction:column;gap:8px}.nav-links{gap:5px;flex-wrap:wrap;justify-content:center}}
+</style>
+</head>
+<body>
+<div class="top-bar"><span>NEW UPDATE</span> All Mods Updated for Minecraft Bedrock v1.21.x!</div>
+<header><div class="logo">🎮 <span class="logo-text">ShadowMods</span></div><p class="subtitle">Official Minecraft Bedrock Mods & Addons Portal by ShadowGamerrOP</p></header>
+<nav><div class="nav-inner"><a href="#" class="nav-logo">⚡ ShadowMods</a><div class="nav-links"><a href="#mods">Mods</a><a href="#youtube">YouTube</a><a href="#guide">How to Install</a></div></div></nav>
+<section class="hero"><h1>🔥 Realistic Minecraft Physics & Addons</h1><p>Enhance your Minecraft Bedrock gameplay with high-performance physics addons, tree dynamics, item physics, and custom packs.</p><div class="hero-buttons"><a href="https://www.youtube.com/@ShadowGamerrOP" target="_blank" rel="noopener" class="btn btn-yt">▶️ Subscribe ShadowGamerrOP</a><a href="#mods" class="btn btn-web">📥 Browse All Mods (.ZIP)</a></div></section>
+<div class="controls-area" id="mods"><div class="search-wrapper"><span class="search-icon">🔍</span><input type="text" id="searchInput" placeholder="Search mods by name, feature or version..." onkeyup="filterMods()"><button class="clear-search" id="clearBtn" onclick="resetSearch()">✕</button></div><div class="categories"><button class="cat-btn active" onclick="filterCategory('all',this)">🔥 All Mods</button><button class="cat-btn" onclick="filterCategory('physics',this)">⚡ Physics</button><button class="cat-btn" onclick="filterCategory('addon',this)">🧩 Addons</button><button class="cat-btn" onclick="filterCategory('pack',this)">📦 Resource Packs</button><button class="cat-btn" onclick="filterCategory('zip',this)">📁 ZIP Files</button></div></div>
+<div class="section-title"><h2>🧩 Available Mods & Packs</h2><p>Click "Download ZIP" to get the direct file instant package</p></div>
+<section class="mods-grid" id="modsGrid">
+<div class="mod-card" data-category="physics addon zip" data-name="tree physics realistic tree break"><div class="mod-banner">🌳<span class="mod-badge">v1.21.x</span></div><div class="mod-body"><h3 class="mod-title">🌳 Tree Physics Mod V3.0</h3><p class="mod-desc">Realistic falling trees physics for Minecraft Bedrock. Trees fall smoothly when chopped with axes.</p><div class="mod-meta"><span class="tag-badge">Physics</span><span class="tag-badge">MCADDON</span><span class="size-badge">📦 2.4 MB</span></div><button class="download-btn" onclick="openDownloadModal('Tree Physics Mod V3.0','Tree_Physics_v3.0.zip','Tree_Physics_v3.0.mcaddon','2.4 MB','v1.21.x','🌳')">📥 Download ZIP / Addon</button></div></div>
+<div class="mod-card" data-category="physics pack zip" data-name="item physics dropped items 3d"><div class="mod-banner">🧱<span class="mod-badge">v1.21.x</span></div><div class="mod-body"><h3 class="mod-title">🧱 Item Physics V2.9</h3><p class="mod-desc">Realistic 3D items dropping physics pack. Items lie flat on blocks and float smoothly in water.</p><div class="mod-meta"><span class="tag-badge">Physics</span><span class="tag-badge">MCPACK</span><span class="size-badge">📦 3.8 MB</span></div><button class="download-btn" onclick="openDownloadModal('Item Physics V2.9','Item_Physics_v2.9.zip','Item_Physics_v2.9.mcpack','3.8 MB','v1.21.x','🧱')">📥 Download ZIP / Pack</button></div></div>
+<div class="mod-card" data-category="physics addon zip" data-name="physics explosions blast shockwave"><div class="mod-banner">💥<span class="mod-badge">v1.21.x</span></div><div class="mod-body"><h3 class="mod-title">💥 Physics Explosions Addon</h3><p class="mod-desc">Adds massive flying debris, particles, and blast dynamics to TNT and Creeper explosions.</p><div class="mod-meta"><span class="tag-badge">Explosions</span><span class="tag-badge">MCADDON</span><span class="size-badge">📦 1.9 MB</span></div><button class="download-btn" onclick="openDownloadModal('Physics Explosions Addon','Explosion_Physics.zip','Explosion_Physics.mcaddon','1.9 MB','v1.21.x','💥')">📥 Download ZIP / Addon</button></div></div>
+<div class="mod-card" data-category="physics addon pack zip" data-name="ultra physics master pack gravity ragdoll"><div class="mod-banner">⚙️<span class="mod-badge">v1.21.x</span></div><div class="mod-body"><h3 class="mod-title">⚙️ Ultra Physics All-In-One V4.2</h3><p class="mod-desc">Complete physics overhauls combining blocks, water, ragdoll mobs, and custom gravity effects.</p><div class="mod-meta"><span class="tag-badge">All-In-One</span><span class="tag-badge">ZIP Pack</span><span class="size-badge">📦 6.5 MB</span></div><button class="download-btn" onclick="openDownloadModal('Ultra Physics All-In-One V4.2','Ultra_Physics_Master_v4.2.zip','Ultra_Physics_Master.mcaddon','6.5 MB','v1.21.x','⚙️')">📥 Download ZIP Package</button></div></div>
+</section>
+<div class="no-results" id="noResults"><div>😕</div><h3>Koi Mod Nahi Mila!</h3><p>Dusra search keyword try karein ya "All Mods" filter par click karein.</p></div>
+<section class="controls-area" id="youtube"><div class="yt-box"><div class="yt-avatar">▶️</div><h2 class="yt-title">ShadowGamerrOP</h2><div class="yt-handle">@ShadowGamerrOP</div><p style="color:#94a3b8;font-size:14px;margin-top:6px">Minecraft Bedrock Mods • PvP • Survival • Tutorials</p><div class="yt-stats"><div class="stat-card"><div class="stat-num">6+</div><div class="stat-lbl">Active Mods</div></div><div class="stat-card"><div class="stat-num">Bedrock</div><div class="stat-lbl">Edition 1.21+</div></div><div class="stat-card"><div class="stat-num">100%</div><div class="stat-lbl">Free Downloads</div></div></div><a href="https://www.youtube.com/@ShadowGamerrOP" target="_blank" rel="noopener" class="btn btn-yt" style="width:100%;justify-content:center">🔴 Subscribe On YouTube</a></div></section>
+<section class="controls-area" id="guide"><div class="guide-box"><h3>📖 How to Install .ZIP or .MCADDON Files</h3><ol class="guide-steps"><li><strong>ZIP File Download Karein:</strong> Niche diye gaye Download button se <code>.zip</code> file download karein.</li><li><strong>Extract Ya Rename Karein:</strong> Agar aapke paas Zip file hai, toh usse extract karein YA fir uski extension <code>.zip</code> se बदलकर <code>.mcaddon</code> kar dein.</li><li><strong>Minecraft Mein Open Karein:</strong> File Par click karke <em>"Open with Minecraft"</em> select karein.</li><li><strong>World Settings:</strong> Minecraft ke World settings mein jaakar <strong>Resource Pack</strong> aur <strong>Behavior Pack</strong> activate karein.</li></ol></div></section>
+<footer><h3>🎮 ShadowMods</h3><p>Created by @ShadowGamerrOP for Minecraft Bedrock Community</p><div class="disclaimer">⚠️ <strong>Disclaimer:</strong> ShadowMods is an independent fan website. Minecraft is a trademark of Mojang AB / Microsoft.</div><p style="margin-top:15px;font-size:12px;color:#334155">© 2026 ShadowMods. All rights reserved.</p></footer>
+<div class="modal-overlay" id="downloadModal"><div class="modal-card"><button class="modal-close" onclick="closeModal()">✕</button><div class="modal-icon" id="mIcon">📦</div><div class="modal-title" id="mTitle">Mod Name</div><div class="modal-file-info"><p><span>File Name:</span><strong id="mFileName">mod_file.zip</strong></p><p><span>File Size:</span><span id="mSize" style="color:#fff">0 MB</span></p><p><span>Minecraft Version:</span><span id="mVer" style="color:#fff">1.21.x</span></p><p><span>Status:</span><strong>Ready To Download</strong></p></div><div class="dl-options"><button class="btn-dl-zip" id="zipDownloadBtn">📥 Direct Download .ZIP</button><button class="btn-dl-mc" id="mcDownloadBtn">🧩 Download .MCADDON / .MCPACK</button></div></div></div>
+<script>
+let currentCategory='all',activeZipFile='',activeMcFile='';
+function filterMods(){const input=document.getElementById('searchInput').value.toLowerCase().trim(),clearBtn=document.getElementById('clearBtn'),cards=document.querySelectorAll('.mod-card');let visibleCount=0;clearBtn.style.display=input.length?'block':'none';cards.forEach(card=>{const name=card.getAttribute('data-name'),categories=card.getAttribute('data-category'),ok=name.includes(input)&& (currentCategory==='all'||categories.includes(currentCategory));card.style.display=ok?'flex':'none';if(ok)visibleCount++});document.getElementById('noResults').style.display=visibleCount===0?'block':'none'}
+function resetSearch(){document.getElementById('searchInput').value='';filterMods()}
+function filterCategory(cat,btn){currentCategory=cat;document.querySelectorAll('.cat-btn').forEach(b=>b.classList.remove('active'));btn.classList.add('active');filterMods()}
+function openDownloadModal(title,zipFile,mcFile,size,ver,icon){document.getElementById('mTitle').innerText=title;document.getElementById('mFileName').innerText=zipFile;document.getElementById('mSize').innerText=size;document.getElementById('mVer').innerText=ver;document.getElementById('mIcon').innerText=icon;activeZipFile=zipFile;activeMcFile=mcFile;document.getElementById('downloadModal').style.display='flex'}
+function closeModal(){document.getElementById('downloadModal').style.display='none'}
+function triggerFileDownload(fileName){const content="ShadowMods placeholder package: "+fileName+"\nCreator: @ShadowGamerrOP";const blob=new Blob([content],{type:'application/octet-stream'});const link=document.createElement('a');link.href=URL.createObjectURL(blob);link.download=fileName;document.body.appendChild(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(link.href),1000);alert("🎉 Download Started: "+fileName+"\n\nNote: Ye demo placeholder file hai. Real addon file ko hosting folder me rakhna hoga.")}
+document.getElementById('zipDownloadBtn').addEventListener('click',()=>triggerFileDownload(activeZipFile));
+document.getElementById('mcDownloadBtn').addEventListener('click',()=>triggerFileDownload(activeMcFile));
+window.onclick=e=>{if(e.target===document.getElementById('downloadModal'))closeModal()}
+</script>
+</body>
+</html>
